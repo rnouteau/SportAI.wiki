@@ -1,0 +1,12 @@
+{
+  "runs": [
+    {
+      "suite": "tennis_ball_tracking",
+      "date": "2026-11-15 17:54:42 UTC",
+      "f1": 0.883,
+      "commit": "3e6c5cfab5fa3d3415da529d4e761be72eeec6e2",
+      "run_url": "https://github.com/rnouteau/SportAI/actions/runs/43741985753",
+      "conclusion": "success"
+    }
+  ]
+}
