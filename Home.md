@@ -7,26 +7,29 @@ Auto-updated from NRT runs on `main` (CI + nightly). Pull request NRT runs do **
 | Field | Value |
 | --- | --- |
 | Status | FAIL |
-| Generated | 2026-11-17 10:32:03 UTC |
-| Workflow | NRT Nightly |
-| Commit | `e8a4ada` |
-| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44063568263) |
+| Generated | 2026-11-17 14:04:48 UTC |
+| Workflow | Tests |
+| Commit | `e7ce854` |
+| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44095585937) |
 | Tolerance | 0.0050 |
 
 ## F1 over time
 
 TOTAL `F1-Score` for each NRT publish on `main` (kept in wiki `nrt-history.json`).
 
+### Tennis ball tracking
+
 ```mermaid
 xychart-beta
-    title "tennis_ball_tracking F1-Score"
-    x-axis ["2026-11-15", "2026-11-15", "2026-11-16", "2026-11-16", "2026-11-16", "2026-11-17"]
+    title "Tennis ball tracking F1-Score"
+    x-axis ["2026-11-15", "2026-11-15", "2026-11-16", "2026-11-16", "2026-11-16", "2026-11-17", "2026-11-17"]
     y-axis "F1" 0.83 --> 0.93
-    line [0.8830, 0.8830, 0.8830, 0.8830, 0.8830, 0.8780]
+    line [0.8830, 0.8830, 0.8830, 0.8830, 0.8830, 0.8780, 0.8780]
 ```
 
 | Date | F1 | Status | Commit |
 | --- | --- | --- | --- |
+| 2026-11-17 | 0.8780 | FAIL | [`e7ce854`](https://github.com/rnouteau/SportAI/actions/runs/44095585937) |
 | 2026-11-17 | 0.8780 | FAIL | [`e8a4ada`](https://github.com/rnouteau/SportAI/actions/runs/44063568263) |
 | 2026-11-16 | 0.8830 | PASS | [`bfa41b3`](https://github.com/rnouteau/SportAI/actions/runs/43836744432) |
 | 2026-11-16 | 0.8830 | PASS | [`171c5ca`](https://github.com/rnouteau/SportAI/actions/runs/43787629937) |
