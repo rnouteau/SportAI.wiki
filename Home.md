@@ -7,10 +7,10 @@ Auto-updated from NRT runs on `main` (CI + nightly). Pull request NRT runs do **
 | Field | Value |
 | --- | --- |
 | Status | FAIL |
-| Generated | 2026-11-17 08:53:14 UTC |
-| Workflow | Tests |
+| Generated | 2026-11-17 10:32:03 UTC |
+| Workflow | NRT Nightly |
 | Commit | `e8a4ada` |
-| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44048358779) |
+| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44063568263) |
 | Tolerance | 0.0050 |
 
 ## F1 over time
@@ -27,7 +27,7 @@ xychart-beta
 
 | Date | F1 | Status | Commit |
 | --- | --- | --- | --- |
-| 2026-11-17 | 0.8780 | FAIL | [`e8a4ada`](https://github.com/rnouteau/SportAI/actions/runs/44048358779) |
+| 2026-11-17 | 0.8780 | FAIL | [`e8a4ada`](https://github.com/rnouteau/SportAI/actions/runs/44063568263) |
 | 2026-11-16 | 0.8830 | PASS | [`bfa41b3`](https://github.com/rnouteau/SportAI/actions/runs/43836744432) |
 | 2026-11-16 | 0.8830 | PASS | [`171c5ca`](https://github.com/rnouteau/SportAI/actions/runs/43787629937) |
 | 2026-11-16 | 0.8830 | PASS | [`78af1c6`](https://github.com/rnouteau/SportAI/actions/runs/43779179028) |
