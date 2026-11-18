@@ -7,10 +7,10 @@ Auto-updated from NRT runs on `main` (CI + nightly). Pull request NRT runs do **
 | Field | Value |
 | --- | --- |
 | Status | PASS (see metric notes) |
-| Generated | 2026-11-17 15:26:36 UTC |
+| Generated | 2026-11-18 02:47:30 UTC |
 | Workflow | Tests |
-| Commit | `cd78467` |
-| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44107544347) |
+| Commit | `08d9b14` |
+| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44222857261) |
 | Tolerance | 0.0050 |
 
 ## F1 over time
@@ -22,13 +22,14 @@ TOTAL `F1-Score` for each NRT publish on `main` (kept in wiki `nrt-history.json`
 ```mermaid
 xychart-beta
     title "Tennis ball tracking F1-Score"
-    x-axis ["2026-11-15", "2026-11-15", "2026-11-16", "2026-11-16", "2026-11-16", "2026-11-17", "2026-11-17", "2026-11-17"]
+    x-axis ["2026-11-15", "2026-11-15", "2026-11-16", "2026-11-16", "2026-11-16", "2026-11-17", "2026-11-17", "2026-11-17", "2026-11-18"]
     y-axis "F1" 0.83 --> 0.93
-    line [0.8830, 0.8830, 0.8830, 0.8830, 0.8830, 0.8780, 0.8780, 0.8780]
+    line [0.8830, 0.8830, 0.8830, 0.8830, 0.8830, 0.8780, 0.8780, 0.8780, 0.8780]
 ```
 
 | Date | F1 | Status | Commit |
 | --- | --- | --- | --- |
+| 2026-11-18 | 0.8780 | PASS | [`08d9b14`](https://github.com/rnouteau/SportAI/actions/runs/44222857261) |
 | 2026-11-17 | 0.8780 | PASS | [`cd78467`](https://github.com/rnouteau/SportAI/actions/runs/44107544347) |
 | 2026-11-17 | 0.8780 | FAIL | [`e7ce854`](https://github.com/rnouteau/SportAI/actions/runs/44095585937) |
 | 2026-11-17 | 0.8780 | FAIL | [`e8a4ada`](https://github.com/rnouteau/SportAI/actions/runs/44063568263) |
@@ -43,13 +44,14 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Tennis player detection F1-Score"
-    x-axis ["2026-11-17"]
+    x-axis ["2026-11-17", "2026-11-18"]
     y-axis "F1" 0.95 --> 1.00
-    line [1.0000]
+    line [1.0000, 1.0000]
 ```
 
 | Date | F1 | Status | Commit |
 | --- | --- | --- | --- |
+| 2026-11-18 | 1.0000 | PASS | [`08d9b14`](https://github.com/rnouteau/SportAI/actions/runs/44222857261) |
 | 2026-11-17 | 1.0000 | PASS | [`cd78467`](https://github.com/rnouteau/SportAI/actions/runs/44107544347) |
 
 ## Tennis ball tracking
