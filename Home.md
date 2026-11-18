@@ -7,10 +7,10 @@ Auto-updated from NRT runs on `main` (CI + nightly). Pull request NRT runs do **
 | Field | Value |
 | --- | --- |
 | Status | PASS (see metric notes) |
-| Generated | 2026-11-18 02:47:30 UTC |
-| Workflow | Tests |
+| Generated | 2026-11-18 10:11:03 UTC |
+| Workflow | NRT Nightly |
 | Commit | `08d9b14` |
-| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44222857261) |
+| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44279586666) |
 | Tolerance | 0.0050 |
 
 ## F1 over time
@@ -29,7 +29,7 @@ xychart-beta
 
 | Date | F1 | Status | Commit |
 | --- | --- | --- | --- |
-| 2026-11-18 | 0.8780 | PASS | [`08d9b14`](https://github.com/rnouteau/SportAI/actions/runs/44222857261) |
+| 2026-11-18 | 0.8780 | PASS | [`08d9b14`](https://github.com/rnouteau/SportAI/actions/runs/44279586666) |
 | 2026-11-17 | 0.8780 | PASS | [`cd78467`](https://github.com/rnouteau/SportAI/actions/runs/44107544347) |
 | 2026-11-17 | 0.8780 | FAIL | [`e7ce854`](https://github.com/rnouteau/SportAI/actions/runs/44095585937) |
 | 2026-11-17 | 0.8780 | FAIL | [`e8a4ada`](https://github.com/rnouteau/SportAI/actions/runs/44063568263) |
@@ -51,7 +51,7 @@ xychart-beta
 
 | Date | F1 | Status | Commit |
 | --- | --- | --- | --- |
-| 2026-11-18 | 1.0000 | PASS | [`08d9b14`](https://github.com/rnouteau/SportAI/actions/runs/44222857261) |
+| 2026-11-18 | 1.0000 | PASS | [`08d9b14`](https://github.com/rnouteau/SportAI/actions/runs/44279586666) |
 | 2026-11-17 | 1.0000 | PASS | [`cd78467`](https://github.com/rnouteau/SportAI/actions/runs/44107544347) |
 
 ## Tennis ball tracking
