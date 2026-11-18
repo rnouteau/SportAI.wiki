@@ -8,11 +8,11 @@ Charts only: TOTAL `F1-Score` over time for each suite (history in wiki `nrt-his
 
 | Field | Value |
 | --- | --- |
-| Status | FAIL |
-| Generated | 2026-11-18 15:00:46 UTC |
+| Status | PASS |
+| Generated | 2026-11-18 15:41:10 UTC |
 | Workflow | Tests |
-| Commit | `c7891a1` |
-| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44326791797) |
+| Commit | `fdeb4af` |
+| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44332790511) |
 
 ## F1 over time
 
@@ -21,9 +21,9 @@ Charts only: TOTAL `F1-Score` over time for each suite (history in wiki `nrt-his
 ```mermaid
 xychart-beta
     title "Tennis ball tracking F1-Score"
-    x-axis ["2026-11-15", "2026-11-15", "2026-11-16", "2026-11-16", "2026-11-16", "2026-11-17", "2026-11-17", "2026-11-17", "2026-11-18", "2026-11-18"]
+    x-axis ["2026-11-15", "2026-11-15", "2026-11-16", "2026-11-16", "2026-11-16", "2026-11-17", "2026-11-17", "2026-11-17", "2026-11-18", "2026-11-18", "2026-11-18"]
     y-axis "F1" 0.83 --> 0.93
-    line [0.8830, 0.8830, 0.8830, 0.8830, 0.8830, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780]
+    line [0.8830, 0.8830, 0.8830, 0.8830, 0.8830, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780]
 ```
 
 ### Tennis player detection
@@ -31,9 +31,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Tennis player detection F1-Score"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-18"]
+    x-axis ["2026-11-17", "2026-11-18", "2026-11-18", "2026-11-18"]
     y-axis "F1" 0.95 --> 1.00
-    line [1.0000, 1.0000, 1.0000]
+    line [1.0000, 1.0000, 1.0000, 1.0000]
 ```
 
 ### Tennis court detection
@@ -41,7 +41,7 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Tennis court detection F1-Score"
-    x-axis ["2026-11-18"]
+    x-axis ["2026-11-18", "2026-11-18"]
     y-axis "F1" 0.93 --> 1.00
-    line [0.9815]
+    line [0.9815, 0.9815]
 ```
