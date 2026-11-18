@@ -183,6 +183,30 @@
       "commit": "5bef08cc28b95ae5935e5ae2257fe8d09e7562d2",
       "run_url": "https://github.com/rnouteau/SportAI/actions/runs/44359567805",
       "conclusion": "success"
+    },
+    {
+      "suite": "tennis_ball_tracking",
+      "date": "2026-11-18 18:11:42 UTC",
+      "f1": 0.878,
+      "commit": "b97b3ae1086f43414a6e5f83fe31c54f4590488d",
+      "run_url": "https://github.com/rnouteau/SportAI/actions/runs/44361383987",
+      "conclusion": "success"
+    },
+    {
+      "suite": "tennis_player_detection",
+      "date": "2026-11-18 18:11:42 UTC",
+      "f1": 1.0,
+      "commit": "b97b3ae1086f43414a6e5f83fe31c54f4590488d",
+      "run_url": "https://github.com/rnouteau/SportAI/actions/runs/44361383987",
+      "conclusion": "success"
+    },
+    {
+      "suite": "tennis_court_detection",
+      "date": "2026-11-18 18:11:42 UTC",
+      "f1": 0.9815,
+      "commit": "b97b3ae1086f43414a6e5f83fe31c54f4590488d",
+      "run_url": "https://github.com/rnouteau/SportAI/actions/runs/44361383987",
+      "conclusion": "success"
     }
   ]
 }
