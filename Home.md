@@ -1,47 +1,14 @@
-# SportAI — Model test results
+# SportAI — model test results
 
-Auto-updated from NRT runs on `main` (CI + nightly). Pull request NRT runs do **not** update this page.
+Latest run: **✅ passed** · 2026-11-21 18:32 UTC · Tests · commit [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/44933824502)
 
-Charts only: TOTAL `F1-Score` over time for each suite (history in wiki `nrt-history.json`).
+| Suite | Key metric | Current | Baseline | Δ | Status | Trend |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Tennis ball detection](Tennis-ball-detection) | F1-Score | 0.8780 | 0.8830 | -0.0050 | 🔴 worse | ▄▄▄▄▄▄▄▄▄▄ |
+| [Tennis player detection](Tennis-player-detection) | F1-Score | 0.8485 | 0.8499 | -0.0014 | ✅ same as baseline | ███████▁▁▁ |
+| [Tennis player tracking](Tennis-player-tracking) | IDF1 | 0.8327 | 0.8335 | -0.0008 | ✅ same as baseline | ▄ |
+| [Tennis court detection](Tennis-court-detection) | F1-Score | 0.9815 | 0.9815 | 0 | ✅ same as baseline | ▄▄▄▄▄▄▄▄▄▄ |
 
-## Latest run
+**Status** compares every metric of every video with the committed baseline (tolerance ±0.005). *Better* or *worse* means the baseline should be reviewed, then regenerated with `--update-baseline`. **Trend**: key metric over the last 10 runs.
 
-| Field | Value |
-| --- | --- |
-| Status | PASS |
-| Generated | 2026-11-21 18:17:49 UTC |
-| Workflow | Tests |
-| Commit | `562f5dd` |
-| Actions run | [open](https://github.com/rnouteau/SportAI/actions/runs/44931372487) |
-
-## F1 over time
-
-### Tennis ball tracking
-
-```mermaid
-xychart-beta
-    title "Tennis ball tracking F1-Score"
-    x-axis ["2026-11-15", "2026-11-15", "2026-11-16", "2026-11-16", "2026-11-16", "2026-11-17", "2026-11-17", "2026-11-17", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-21", "2026-11-21"]
-    y-axis "F1" 0.83 --> 0.93
-    line [0.8830, 0.8830, 0.8830, 0.8830, 0.8830, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780]
-```
-
-### Tennis player detection
-
-```mermaid
-xychart-beta
-    title "Tennis player detection F1-Score"
-    x-axis ["2026-11-17", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-21", "2026-11-21"]
-    y-axis "F1" 0.80 --> 1.00
-    line [1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.8485, 0.8485]
-```
-
-### Tennis court detection
-
-```mermaid
-xychart-beta
-    title "Tennis court detection F1-Score"
-    x-axis ["2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-21", "2026-11-21"]
-    y-axis "F1" 0.93 --> 1.00
-    line [0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815]
-```
+Updated automatically by the NRT runs on `main` (CI and nightly). Pull request runs do not update the wiki.
