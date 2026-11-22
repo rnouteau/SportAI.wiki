@@ -2,7 +2,7 @@
 
 Player identities over time (MOT metrics): IDF1 = share of time each player keeps the right id; ID switches = times an id jumps to another person.
 
-Latest run: **✅ passed** · 2026-11-21 18:32 UTC · Tests · commit [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/44933824502) — **✅ same as baseline**
+Latest run: **✅ passed** · 2026-11-22 09:54 UTC · NRT Nightly · commit [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45007584101) — **✅ same as baseline**
 
 ## Results (TOTAL)
 
@@ -33,10 +33,17 @@ Latest run: **✅ passed** · 2026-11-21 18:32 UTC · Tests · commit [`d059aa3`
 
 ## History
 
-_The IDF1 chart appears after two runs._
+```mermaid
+xychart-beta
+    title "Tennis player tracking — IDF1"
+    x-axis ["11-21", "11-22"]
+    y-axis "IDF1" 0.823 --> 0.843
+    line [0.8327, 0.8327]
+```
 
 | Date | Commit | IDF1 | Job | Link |
 | --- | --- | --- | --- | --- |
+| 2026-11-22 09:54 | [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) | 0.8327 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45007584101) |
 | 2026-11-21 18:32 | [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) | 0.8327 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/44933824502) |
 
 [← Back to Home](Home)
