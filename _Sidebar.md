@@ -5,6 +5,5 @@
 **Test suites**
 
 - [Tennis ball detection](Tennis-ball-detection)
-- [Tennis player detection](Tennis-player-detection)
-- [Tennis player tracking](Tennis-player-tracking)
+- [Tennis players](Tennis-players)
 - [Tennis court detection](Tennis-court-detection)

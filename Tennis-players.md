@@ -1,0 +1,56 @@
+# Tennis players
+
+The two players, from one MOT annotation: boxes (Precision, Recall, Mean IoU), identities over time (IDF1 = share of the time each player keeps one id, ID switches) and roles (Role accuracy = P1 really is the near player).
+
+Latest run: **✅ passed** · 2026-11-23 11:01 UTC · NRT Nightly · commit [`a8f7be1`](https://github.com/rnouteau/SportAI/commit/a8f7be1bab68509d11ca518ed508d75d70c154d9) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45155803482) — **✅ same as baseline**
+
+## Results (TOTAL)
+
+| Metric | Current | Baseline | Δ | Status |
+| --- | --- | --- | --- | --- |
+| Precision | 0.9922 | 0.9930 | -0.0008 | ✅ same as baseline |
+| Recall | 0.9922 | 0.9930 | -0.0008 | ✅ same as baseline |
+| F1-Score | 0.9922 | 0.9930 | -0.0008 | ✅ same as baseline |
+| Mean IoU | 0.9311 | 0.9342 | -0.0031 | ✅ same as baseline |
+| **IDF1** | 0.9922 | 0.9930 | -0.0008 | ✅ same as baseline |
+| ID switches (lower is better) | 0 | 0 | 0 | ✅ same as baseline |
+| MOTA | 0.9843 | 0.9859 | -0.0016 | ✅ same as baseline |
+| Role accuracy | 1.0000 | 1.0000 | 0 | ✅ same as baseline |
+
+## Per video (3)
+
+| Video | Precision | Recall | F1-Score | Mean IoU | IDF1 | ID switches | MOTA | Role accuracy | GT | TP | FP | FN |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A BLOCKBUSTER Final ｜ Jannik Sinner vs Alexander Zverev Full Match Replay ｜ Wimbledon 2026 [3x3eEWCZmWQ]_cut_2094_2720.mp4 | 0.9912 | 0.9912 | 0.9912 | 0.9564 | 0.9912 | 0 | 0.9824 | 1.0000 | 1252 | 1241 | 11 | 11 |
+| Alexander Zverev vs_cut_3_776.mp4 | 0.9884 | 0.9884 | 0.9884 | 0.9195 | 0.9884 | 0 | 0.9767 | 1.0000 | 1462 | 1445 | 17 | 17 |
+| Fonseca vs Djokovic ｜ Full match ｜ Roland-Garros Round 3 2026 [n2zjuuvgkGY]_cut_3354_3847.mp4 | 0.9990 | 0.9990 | 0.9990 | 0.9161 | 0.9990 | 0 | 0.9980 | 1.0000 | 986 | 985 | 1 | 1 |
+
+## Context
+
+| Setting | Value |
+| --- | --- |
+| device | `cpu` |
+| dataset revision | `v4` |
+| TennisPlayerModel.weights | `yolo11s.pt` |
+| TennisCourtModel.weights | `TENNIS_COURT_MODEL_18_11_2026.pt` |
+| stats | `TennisLegsCourtStat, TennisSideStat, TennisPlayerSelectorStat` |
+| evaluation.iou threshold | `0.5` |
+
+## History
+
+```mermaid
+xychart-beta
+    title "Tennis players — IDF1"
+    x-axis ["11-21", "11-22", "11-22", "11-23"]
+    y-axis "IDF1" 0.801 --> 1.000
+    line [0.8327, 0.8327, 0.9922, 0.9922]
+```
+
+| Date | Commit | IDF1 | Job | Link |
+| --- | --- | --- | --- | --- |
+| 2026-11-23 11:01 | [`a8f7be1`](https://github.com/rnouteau/SportAI/commit/a8f7be1bab68509d11ca518ed508d75d70c154d9) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45155803482) |
+| 2026-11-22 17:19 | [`f2340e1`](https://github.com/rnouteau/SportAI/commit/f2340e1bd3f39e6d80cbad2f43e991571c13fad2) | 0.9922 | failure | [run](https://github.com/rnouteau/SportAI/actions/runs/45044775790) |
+| 2026-11-22 09:54 | [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) | 0.8327 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45007584101) |
+| 2026-11-21 18:32 | [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) | 0.8327 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/44933824502) |
+
+[← Back to Home](Home)
