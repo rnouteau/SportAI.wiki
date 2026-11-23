@@ -2,7 +2,7 @@
 
 The two players, from one MOT annotation: boxes (Precision, Recall, Mean IoU), identities over time (IDF1 = share of the time each player keeps one id, ID switches) and roles (Role accuracy = P1 really is the near player).
 
-Latest run: **✅ passed** · 2026-11-23 11:01 UTC · NRT Nightly · commit [`a8f7be1`](https://github.com/rnouteau/SportAI/commit/a8f7be1bab68509d11ca518ed508d75d70c154d9) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45155803482) — **✅ same as baseline**
+Latest run: **✅ passed** · 2026-11-23 15:06 UTC · Tests · commit [`990ceab`](https://github.com/rnouteau/SportAI/commit/990ceabeed519f6c405e83d1c12ce360000b3199) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45194431568) — **✅ same as baseline**
 
 ## Results (TOTAL)
 
@@ -33,7 +33,7 @@ Latest run: **✅ passed** · 2026-11-23 11:01 UTC · NRT Nightly · commit [`a8
 | dataset revision | `v4` |
 | TennisPlayerModel.weights | `yolo11s.pt` |
 | TennisCourtModel.weights | `TENNIS_COURT_MODEL_18_11_2026.pt` |
-| stats | `TennisLegsCourtStat, TennisSideStat, TennisPlayerSelectorStat` |
+| stats | `TennisLegsCourtStat, TennisPlayerSideStat, TennisPlayerSelectorStat` |
 | evaluation.iou threshold | `0.5` |
 
 ## History
@@ -41,13 +41,14 @@ Latest run: **✅ passed** · 2026-11-23 11:01 UTC · NRT Nightly · commit [`a8
 ```mermaid
 xychart-beta
     title "Tennis players — IDF1"
-    x-axis ["11-21", "11-22", "11-22", "11-23"]
+    x-axis ["11-21", "11-22", "11-22", "11-23", "11-23"]
     y-axis "IDF1" 0.801 --> 1.000
-    line [0.8327, 0.8327, 0.9922, 0.9922]
+    line [0.8327, 0.8327, 0.9922, 0.9922, 0.9922]
 ```
 
 | Date | Commit | IDF1 | Job | Link |
 | --- | --- | --- | --- | --- |
+| 2026-11-23 15:06 | [`990ceab`](https://github.com/rnouteau/SportAI/commit/990ceabeed519f6c405e83d1c12ce360000b3199) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45194431568) |
 | 2026-11-23 11:01 | [`a8f7be1`](https://github.com/rnouteau/SportAI/commit/a8f7be1bab68509d11ca518ed508d75d70c154d9) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45155803482) |
 | 2026-11-22 17:19 | [`f2340e1`](https://github.com/rnouteau/SportAI/commit/f2340e1bd3f39e6d80cbad2f43e991571c13fad2) | 0.9922 | failure | [run](https://github.com/rnouteau/SportAI/actions/runs/45044775790) |
 | 2026-11-22 09:54 | [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) | 0.8327 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45007584101) |
