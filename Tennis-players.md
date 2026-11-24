@@ -2,7 +2,7 @@
 
 The two players, from one MOT annotation: boxes (Precision, Recall, Mean IoU), identities over time (IDF1 = share of the time each player keeps one id, ID switches) and roles (Role accuracy = P1 really is the near player).
 
-Latest run: **✅ passed** · 2026-11-24 02:25 UTC · Tests · commit [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45308525861) — **✅ same as baseline**
+Latest run: **✅ passed** · 2026-11-24 12:20 UTC · NRT Nightly · commit [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45390171909) — **✅ same as baseline**
 
 ## Results (TOTAL)
 
@@ -48,7 +48,7 @@ xychart-beta
 
 | Date | Commit | IDF1 | Job | Link |
 | --- | --- | --- | --- | --- |
-| 2026-11-24 02:25 | [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45308525861) |
+| 2026-11-24 12:20 | [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45390171909) |
 | 2026-11-23 15:06 | [`990ceab`](https://github.com/rnouteau/SportAI/commit/990ceabeed519f6c405e83d1c12ce360000b3199) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45194431568) |
 | 2026-11-23 11:01 | [`a8f7be1`](https://github.com/rnouteau/SportAI/commit/a8f7be1bab68509d11ca518ed508d75d70c154d9) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45155803482) |
 | 2026-11-22 17:19 | [`f2340e1`](https://github.com/rnouteau/SportAI/commit/f2340e1bd3f39e6d80cbad2f43e991571c13fad2) | 0.9922 | failure | [run](https://github.com/rnouteau/SportAI/actions/runs/45044775790) |
