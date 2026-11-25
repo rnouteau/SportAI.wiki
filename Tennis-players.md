@@ -2,7 +2,7 @@
 
 The two players, from one MOT annotation: boxes (Precision, Recall, Mean IoU), identities over time (IDF1 = share of the time each player keeps one id, ID switches) and roles (Role accuracy = P1 really is the near player).
 
-Latest run: **✅ passed** · 2026-11-24 12:20 UTC · NRT Nightly · commit [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45390171909) — **✅ same as baseline**
+Latest run: **✅ passed** · 2026-11-25 11:25 UTC · NRT Nightly · commit [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45599686355) — **✅ same as baseline**
 
 ## Results (TOTAL)
 
@@ -41,13 +41,14 @@ Latest run: **✅ passed** · 2026-11-24 12:20 UTC · NRT Nightly · commit [`fe
 ```mermaid
 xychart-beta
     title "Tennis players — IDF1"
-    x-axis ["11-21", "11-22", "11-22", "11-23", "11-23", "11-24"]
+    x-axis ["11-21", "11-22", "11-22", "11-23", "11-23", "11-24", "11-25"]
     y-axis "IDF1" 0.801 --> 1.000
-    line [0.8327, 0.8327, 0.9922, 0.9922, 0.9922, 0.9922]
+    line [0.8327, 0.8327, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922]
 ```
 
 | Date | Commit | IDF1 | Job | Link |
 | --- | --- | --- | --- | --- |
+| 2026-11-25 11:25 | [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45599686355) |
 | 2026-11-24 12:20 | [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45390171909) |
 | 2026-11-23 15:06 | [`990ceab`](https://github.com/rnouteau/SportAI/commit/990ceabeed519f6c405e83d1c12ce360000b3199) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45194431568) |
 | 2026-11-23 11:01 | [`a8f7be1`](https://github.com/rnouteau/SportAI/commit/a8f7be1bab68509d11ca518ed508d75d70c154d9) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45155803482) |
