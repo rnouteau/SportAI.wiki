@@ -1,11 +1,11 @@
 # SportAI — model test results
 
-Latest run: **✅ passed** · 2026-11-25 11:25 UTC · NRT Nightly · commit [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45599686355)
+Latest run: **✅ passed** · 2026-11-26 10:52 UTC · NRT Nightly · commit [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45802209171)
 
 | Suite | Key metric | Current | Baseline | Δ | Status | Trend |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Tennis ball detection](Tennis-ball-detection) | F1-Score | 0.8780 | 0.8830 | -0.0050 | 🔴 worse | ▄▄▄▄▄▄▄▄▄▄ |
-| [Tennis players](Tennis-players) | IDF1 | 0.9922 | 0.9930 | -0.0008 | ✅ same as baseline | ▁▁█████ |
+| [Tennis players](Tennis-players) | IDF1 | 0.9922 | 0.9930 | -0.0008 | ✅ same as baseline | ▁▁██████ |
 | [Tennis court detection](Tennis-court-detection) | F1-Score | 0.9815 | 0.9815 | 0 | ✅ same as baseline | ▄▄▄▄▄▄▄▄▄▄ |
 
 **Status** compares every metric of every video with the committed baseline (tolerance ±0.005). *Better* or *worse* means the baseline should be reviewed, then regenerated with `--update-baseline`. **Trend**: key metric over the last 10 runs.

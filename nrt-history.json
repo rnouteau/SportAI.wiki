@@ -884,6 +884,51 @@
         "Recall": 0.9795,
         "F1-Score": 0.9815
       }
+    },
+    {
+      "suite": "tennis_ball_detection",
+      "date": "2026-11-26 10:52 UTC",
+      "commit": "17d086b182b91b1057ad101780778ae29a98381b",
+      "run_url": "https://github.com/rnouteau/SportAI/actions/runs/45802209171",
+      "conclusion": "success",
+      "metrics": {
+        "Accuracy": 0.8667,
+        "Precision": 0.9925,
+        "Recall": 0.7873,
+        "F1-Score": 0.878
+      }
+    },
+    {
+      "suite": "tennis_players",
+      "date": "2026-11-26 10:52 UTC",
+      "commit": "17d086b182b91b1057ad101780778ae29a98381b",
+      "run_url": "https://github.com/rnouteau/SportAI/actions/runs/45802209171",
+      "conclusion": "success",
+      "metrics": {
+        "Precision": 0.9922,
+        "Recall": 0.9922,
+        "F1-Score": 0.9922,
+        "Mean IoU": 0.9311,
+        "IDF1": 0.9922,
+        "ID switches": 0.0,
+        "MOTA": 0.9843,
+        "Role accuracy": 1.0
+      }
+    },
+    {
+      "suite": "tennis_court_detection",
+      "date": "2026-11-26 10:52 UTC",
+      "commit": "17d086b182b91b1057ad101780778ae29a98381b",
+      "run_url": "https://github.com/rnouteau/SportAI/actions/runs/45802209171",
+      "conclusion": "success",
+      "metrics": {
+        "PCK@0.05": 0.973,
+        "PCK@0.1": 0.9811,
+        "OKS": 0.9432,
+        "Precision": 0.9835,
+        "Recall": 0.9795,
+        "F1-Score": 0.9815
+      }
     }
   ]
 }
