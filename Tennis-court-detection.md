@@ -2,7 +2,7 @@
 
 The 14 court keypoints, matched to the annotation (PCK, OKS, F1).
 
-Latest run: **✅ passed** · 2026-11-27 11:12 UTC · NRT Nightly · commit [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/45983514757) — **✅ same as baseline**
+Latest run: **✅ passed** · 2026-11-28 10:12 UTC · NRT Nightly · commit [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/46132563489) — **✅ same as baseline**
 
 ## Results (TOTAL)
 
@@ -93,13 +93,14 @@ Latest run: **✅ passed** · 2026-11-27 11:12 UTC · NRT Nightly · commit [`17
 ```mermaid
 xychart-beta
     title "Tennis court detection — F1-Score"
-    x-axis ["11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-19", "11-20", "11-21", "11-21", "11-21", "11-21", "11-22", "11-22", "11-23", "11-23", "11-24", "11-25", "11-26", "11-27"]
+    x-axis ["11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-18", "11-19", "11-20", "11-21", "11-21", "11-21", "11-21", "11-22", "11-22", "11-23", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28"]
     y-axis "F1-Score" 0.972 --> 0.992
-    line [0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815]
+    line [0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815, 0.9815]
 ```
 
 | Date | Commit | F1-Score | Job | Link |
 | --- | --- | --- | --- | --- |
+| 2026-11-28 10:12 | [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) | 0.9815 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/46132563489) |
 | 2026-11-27 11:12 | [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) | 0.9815 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45983514757) |
 | 2026-11-26 10:52 | [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) | 0.9815 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45802209171) |
 | 2026-11-25 11:25 | [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) | 0.9815 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45599686355) |
@@ -109,6 +110,5 @@ xychart-beta
 | 2026-11-22 17:19 | [`f2340e1`](https://github.com/rnouteau/SportAI/commit/f2340e1bd3f39e6d80cbad2f43e991571c13fad2) | 0.9815 | failure | [run](https://github.com/rnouteau/SportAI/actions/runs/45044775790) |
 | 2026-11-22 09:54 | [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) | 0.9815 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45007584101) |
 | 2026-11-21 18:32 | [`d059aa3`](https://github.com/rnouteau/SportAI/commit/d059aa34bfb396f7221d4521128efb479b39c628) | 0.9815 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/44933824502) |
-| 2026-11-21 18:17 | [`562f5dd`](https://github.com/rnouteau/SportAI/commit/562f5ddeb28272428866e1442895f4d6d6b28070) | 0.9815 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/44931372487) |
 
 [← Back to Home](Home)
