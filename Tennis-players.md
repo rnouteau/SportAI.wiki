@@ -2,7 +2,7 @@
 
 The two players, from one MOT annotation: boxes (Precision, Recall, Mean IoU), identities over time (IDF1 = share of the time each player keeps one id, ID switches) and roles (Role accuracy = P1 really is the near player).
 
-Latest run: **cancelled** · 2026-11-29 11:26 UTC · NRT Nightly · commit [`2502fbe`](https://github.com/rnouteau/SportAI/commit/2502fbe1889b844c277a60d83b519915dc238012) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/46249798086) — **✅ same as baseline**
+Latest run: **cancelled** · 2026-11-30 00:25 UTC · Tests · commit [`6a7a5e2`](https://github.com/rnouteau/SportAI/commit/6a7a5e21948927c2e39c6b3acd2daedfe0733d0b) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/46320103962) — **✅ same as baseline**
 
 ## Results (TOTAL)
 
@@ -41,13 +41,14 @@ Latest run: **cancelled** · 2026-11-29 11:26 UTC · NRT Nightly · commit [`250
 ```mermaid
 xychart-beta
     title "Tennis players — IDF1"
-    x-axis ["11-21", "11-22", "11-22", "11-23", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-28", "11-29"]
+    x-axis ["11-21", "11-22", "11-22", "11-23", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-28", "11-29", "11-30"]
     y-axis "IDF1" 0.801 --> 1.000
-    line [0.8327, 0.8327, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922]
+    line [0.8327, 0.8327, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922, 0.9922]
 ```
 
 | Date | Commit | IDF1 | Job | Link |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 00:25 | [`6a7a5e2`](https://github.com/rnouteau/SportAI/commit/6a7a5e21948927c2e39c6b3acd2daedfe0733d0b) | 0.9922 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/46320103962) |
 | 2026-11-29 11:26 | [`2502fbe`](https://github.com/rnouteau/SportAI/commit/2502fbe1889b844c277a60d83b519915dc238012) | 0.9922 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/46249798086) |
 | 2026-11-28 19:53 | [`2502fbe`](https://github.com/rnouteau/SportAI/commit/2502fbe1889b844c277a60d83b519915dc238012) | 0.9922 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/46175338348) |
 | 2026-11-28 10:12 | [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/46132563489) |
@@ -57,6 +58,5 @@ xychart-beta
 | 2026-11-24 12:20 | [`feed469`](https://github.com/rnouteau/SportAI/commit/feed4699ecfc8bf92730fb43cd82bed69b934109) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45390171909) |
 | 2026-11-23 15:06 | [`990ceab`](https://github.com/rnouteau/SportAI/commit/990ceabeed519f6c405e83d1c12ce360000b3199) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45194431568) |
 | 2026-11-23 11:01 | [`a8f7be1`](https://github.com/rnouteau/SportAI/commit/a8f7be1bab68509d11ca518ed508d75d70c154d9) | 0.9922 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/45155803482) |
-| 2026-11-22 17:19 | [`f2340e1`](https://github.com/rnouteau/SportAI/commit/f2340e1bd3f39e6d80cbad2f43e991571c13fad2) | 0.9922 | failure | [run](https://github.com/rnouteau/SportAI/actions/runs/45044775790) |
 
 [← Back to Home](Home)
