@@ -2,7 +2,7 @@
 
 TrackNet ball position per frame, matched to the annotated ball.
 
-Latest run: **cancelled** · 2026-11-30 00:25 UTC · Tests · commit [`6a7a5e2`](https://github.com/rnouteau/SportAI/commit/6a7a5e21948927c2e39c6b3acd2daedfe0733d0b) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/46320103962) — **🔴 worse**
+Latest run: **cancelled** · 2026-11-30 12:42 UTC · NRT Nightly · commit [`6a7a5e2`](https://github.com/rnouteau/SportAI/commit/6a7a5e21948927c2e39c6b3acd2daedfe0733d0b) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/46407081774) — **🔴 worse**
 
 ## Results (TOTAL)
 
@@ -41,7 +41,7 @@ xychart-beta
 
 | Date | Commit | F1-Score | Job | Link |
 | --- | --- | --- | --- | --- |
-| 2026-11-30 00:25 | [`6a7a5e2`](https://github.com/rnouteau/SportAI/commit/6a7a5e21948927c2e39c6b3acd2daedfe0733d0b) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/46320103962) |
+| 2026-11-30 12:42 | [`6a7a5e2`](https://github.com/rnouteau/SportAI/commit/6a7a5e21948927c2e39c6b3acd2daedfe0733d0b) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/46407081774) |
 | 2026-11-29 11:26 | [`2502fbe`](https://github.com/rnouteau/SportAI/commit/2502fbe1889b844c277a60d83b519915dc238012) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/46249798086) |
 | 2026-11-28 19:53 | [`2502fbe`](https://github.com/rnouteau/SportAI/commit/2502fbe1889b844c277a60d83b519915dc238012) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/46175338348) |
 | 2026-11-28 10:12 | [`17d086b`](https://github.com/rnouteau/SportAI/commit/17d086b182b91b1057ad101780778ae29a98381b) | 0.8780 | success | [run](https://github.com/rnouteau/SportAI/actions/runs/46132563489) |
