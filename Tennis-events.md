@@ -2,7 +2,7 @@
 
 Ball events (serve, hit, bounce): an annotated event is found when an event of the same type is predicted at most 0.1 s away. F1 per type and over all types.
 
-> ⚪ Not run in the latest NRT run (2026-12-12 18:07 UTC). History below is from earlier runs.
+> ⚪ Not run in the latest NRT run (2026-12-13 17:09 UTC). History below is from earlier runs.
 
 ## History
 
