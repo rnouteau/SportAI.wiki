@@ -2,7 +2,7 @@
 
 TrackNet ball position per frame, matched to the annotated ball.
 
-Latest run: **cancelled** · 2026-12-13 17:09 UTC · NRT Nightly · commit [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/49129045587) — **🔴 worse**
+Latest run: **cancelled** · 2026-12-14 18:27 UTC · NRT Nightly · commit [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/49341502051) — **🔴 worse**
 
 ## Results (TOTAL)
 
@@ -34,13 +34,14 @@ Latest run: **cancelled** · 2026-12-13 17:09 UTC · NRT Nightly · commit [`b69
 ```mermaid
 xychart-beta
     title "Tennis ball detection — F1-Score"
-    x-axis ["11-20", "11-21", "11-21", "11-21", "11-21", "11-22", "11-22", "11-23", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13"]
+    x-axis ["11-21", "11-21", "11-21", "11-21", "11-22", "11-22", "11-23", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14"]
     y-axis "F1-Score" 0.868 --> 0.888
     line [0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780, 0.8780]
 ```
 
 | Date | Commit | F1-Score | Job | Link |
 | --- | --- | --- | --- | --- |
+| 2026-12-14 18:27 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/49341502051) |
 | 2026-12-13 17:09 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/49129045587) |
 | 2026-12-12 18:07 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/48998621403) |
 | 2026-12-11 19:14 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/48839487921) |
@@ -50,6 +51,5 @@ xychart-beta
 | 2026-12-07 12:34 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/47806355608) |
 | 2026-12-06 11:28 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/47635903483) |
 | 2026-12-05 11:48 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/47508676864) |
-| 2026-12-04 04:24 | [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) | 0.8780 | cancelled | [run](https://github.com/rnouteau/SportAI/actions/runs/47255145412) |
 
 [← Back to Home](Home)
