@@ -1,6 +1,6 @@
 # SportAI — model test results
 
-Latest run: **cancelled** · 2026-12-16 14:44 UTC · NRT Nightly · commit [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/49805100042)
+Latest run: **cancelled** · 2026-12-17 09:38 UTC · NRT Nightly · commit [`b69510b`](https://github.com/rnouteau/SportAI/commit/b69510b8e6bd6844c3d8dd43829ec9bd0e979818) · [Actions run](https://github.com/rnouteau/SportAI/actions/runs/50007038348)
 
 | Suite | Key metric | Current | Baseline | Δ | Status | Trend |
 | --- | --- | --- | --- | --- | --- | --- |
